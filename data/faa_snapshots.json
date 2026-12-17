@@ -239,8 +239,247 @@
         }
       ],
       "note": "Seed snapshot captured by reading the live site in a browser on 2026-11-22. The program table (dashboard) and headline tiles in the same bundle differ slightly (e.g. telecom 3,624 vs 3,651); the headline tiles appear to be more recent."
+    },
+    {
+      "asOf": "2026-12-15",
+      "capturedAt": "2026-12-17T19:15:56Z",
+      "source": "https://modernskies.faa.gov/",
+      "bundle": "https://modernskies.faa.gov/assets/index-DoaTptQv.js",
+      "programsHash": "5805df8eadfae0e6",
+      "programs": [
+        {
+          "id": "tdm-to-ip",
+          "name": "TDM-to-IP (TIR)",
+          "category": "Communications",
+          "percentComplete": 71,
+          "onTrack": true,
+          "completed": 3685,
+          "targetAsOfDate": 3072,
+          "totalPlanned": 5170,
+          "monthComplete": 60,
+          "monthPlan": 150,
+          "unitName": "Projects"
+        },
+        {
+          "id": "radio",
+          "name": "Radio (NEXCOM)",
+          "category": "Communications",
+          "percentComplete": 33,
+          "onTrack": true,
+          "completed": 516,
+          "targetAsOfDate": 468,
+          "totalPlanned": 1581,
+          "monthComplete": 31,
+          "monthPlan": 32,
+          "unitName": "Sites"
+        },
+        {
+          "id": "analog-protocol",
+          "name": "Analog Protocol Converter (APC)",
+          "category": "Communications",
+          "percentComplete": 12,
+          "onTrack": false,
+          "completed": 323,
+          "targetAsOfDate": 405,
+          "totalPlanned": 2696,
+          "monthComplete": 60,
+          "monthPlan": 95,
+          "unitName": "Sites"
+        },
+        {
+          "id": "voice-switch",
+          "name": "Voice Switch (IPVCS)",
+          "category": "Communications",
+          "percentComplete": 51,
+          "onTrack": false,
+          "completed": 231,
+          "targetAsOfDate": 152,
+          "totalPlanned": 450,
+          "monthComplete": 5,
+          "monthPlan": 18,
+          "unitName": "Switches"
+        },
+        {
+          "id": "e-ids",
+          "name": "Enterprise Info Display (E-IDS)",
+          "category": "Automation",
+          "percentComplete": 1,
+          "onTrack": true,
+          "completed": 5,
+          "targetAsOfDate": 0,
+          "totalPlanned": 435,
+          "monthComplete": 0,
+          "monthPlan": 0,
+          "unitName": "Displays"
+        },
+        {
+          "id": "tfdm",
+          "name": "Flight Data Manager (TFDM)",
+          "category": "Automation",
+          "percentComplete": 31,
+          "onTrack": true,
+          "completed": 28,
+          "targetAsOfDate": 28,
+          "totalPlanned": 89,
+          "monthComplete": 2,
+          "monthPlan": 2,
+          "unitName": "Towers"
+        },
+        {
+          "id": "radar",
+          "name": "Radar (RSR)",
+          "category": "Surveillance",
+          "percentComplete": 3,
+          "onTrack": false,
+          "completed": 20,
+          "targetAsOfDate": 22,
+          "totalPlanned": 612,
+          "monthComplete": 5,
+          "monthPlan": 5,
+          "unitName": "Radars"
+        },
+        {
+          "id": "sai",
+          "name": "Surface Awareness (SAI)",
+          "category": "Surveillance",
+          "percentComplete": 65,
+          "onTrack": true,
+          "completed": 143,
+          "targetAsOfDate": 130,
+          "totalPlanned": 220,
+          "monthComplete": 0,
+          "monthPlan": 41,
+          "unitName": "Sites"
+        },
+        {
+          "id": "smr",
+          "name": "Surface Movement Radar (SMR)",
+          "category": "Surveillance",
+          "percentComplete": 15,
+          "onTrack": true,
+          "completed": 8,
+          "targetAsOfDate": 6,
+          "totalPlanned": 53,
+          "monthComplete": 0,
+          "monthPlan": 0,
+          "unitName": "Radars"
+        },
+        {
+          "id": "alaska",
+          "name": "Alaska (AWOS/VWOS/AAC)",
+          "category": "Alaska Airspace",
+          "percentComplete": 26,
+          "onTrack": true,
+          "completed": 49,
+          "targetAsOfDate": 44,
+          "totalPlanned": 191,
+          "monthComplete": 6,
+          "monthPlan": 9,
+          "unitName": "Sites"
+        },
+        {
+          "id": "uis",
+          "name": "Unstaffed Infrastructure (UIS)",
+          "category": "Facilities",
+          "percentComplete": 6,
+          "onTrack": true,
+          "completed": 8,
+          "targetAsOfDate": 4,
+          "totalPlanned": 140,
+          "monthComplete": 5,
+          "monthPlan": 2,
+          "unitName": "Sites"
+        },
+        {
+          "id": "tss",
+          "name": "Tower Simulation System (TSS)",
+          "category": "Other Systems",
+          "percentComplete": 20,
+          "onTrack": false,
+          "completed": 23,
+          "targetAsOfDate": 25,
+          "totalPlanned": 117,
+          "monthComplete": 2,
+          "monthPlan": 5,
+          "unitName": "Simulators"
+        }
+      ],
+      "headline": [
+        {
+          "project": "Telecommunications replacements",
+          "completed": 3684,
+          "total": 5170,
+          "percent": 71,
+          "upcomingThisMonth": 232,
+          "label": "Of 5,170 Telecommunications Replaced"
+        },
+        {
+          "project": "Surface Awareness Initiative installations",
+          "completed": 143,
+          "total": 220,
+          "percent": 65,
+          "upcomingThisMonth": 0,
+          "label": "Of 220 Surface Awareness Initiatives Installed"
+        },
+        {
+          "project": "Radio Site Conversions",
+          "completed": 531,
+          "total": 1581,
+          "percent": 34,
+          "upcomingThisMonth": 41,
+          "label": "Of 1,581 Radio Sites Converted"
+        },
+        {
+          "project": "Electronic Flight Strip implementations",
+          "completed": 30,
+          "total": 89,
+          "percent": 34,
+          "upcomingThisMonth": 1,
+          "label": "Of 89 Electronic Flight Strips Implemented"
+        },
+        {
+          "project": "IP Voice Switch Installations",
+          "completed": 232,
+          "total": 450,
+          "percent": 52,
+          "upcomingThisMonth": 0,
+          "label": "Of 450 IP Voice Switches Installed"
+        },
+        {
+          "project": "New Radar System deployments",
+          "completed": 22,
+          "total": 612,
+          "percent": 4,
+          "upcomingThisMonth": 13,
+          "label": "Of 612 New Radar Systems Deployed"
+        },
+        {
+          "project": "Tower Simulation System Deployments",
+          "completed": 24,
+          "total": 117,
+          "percent": 21,
+          "upcomingThisMonth": 3,
+          "label": "Of 117 Tower Simulation Systems Deployed"
+        },
+        {
+          "project": "Enterprise Information Display Systems Planned",
+          "completed": 5,
+          "total": 435,
+          "percent": 1,
+          "upcomingThisMonth": 2,
+          "label": "Of 435 Enterprise Information Display Systems Planned"
+        },
+        {
+          "project": "Surface Movement Radar Installations",
+          "completed": 8,
+          "total": 53,
+          "percent": 15,
+          "upcomingThisMonth": 3,
+          "label": "Of 53 Surface Movement Radars Installed"
+        }
+      ]
     }
   ],
-  "updated": "2026-11-22T22:40:00Z",
+  "updated": "2026-12-17T19:15:56Z",
   "about": "Monthly snapshots of the FAA Modern Skies tracker (modernskies.faa.gov). Appended by scripts/update_faa.py via .github/workflows/monthly-update.yml."
 }
